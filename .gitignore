@@ -1,0 +1,16 @@
+# Build outputs & binaries
+releases/
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+
+# Local caches & OS files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.idea/
+.gradle/
+build/

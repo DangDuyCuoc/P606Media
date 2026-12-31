@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB Mass Storage, Bulk-Only Transport (0x50), SCSI Transparent (0x06) -->
+    <usb-device class="8" subclass="6" protocol="80" />
+    <!-- USB Mass Storage, Bulk-Only Transport (0x50), ATAPI / MMC-2 Optical (0x02) -->
+    <usb-device class="8" subclass="2" protocol="80" />
+    <!-- Specific USB Optical Drive Bridge (0x7825 / 0xA2A4) -->
+    <usb-device vendor-id="30757" product-id="41636" />
+</resources>

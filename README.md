@@ -1,5 +1,16 @@
 # P6-06 Media (`vn.p606.media`)
 
+<!-- AI-HANDOFF-SYNC:START -->
+## 📌 Trạng Thái Phiên Bản & Bàn Giao AI (AI Handoff)
+
+- **Phiên bản hiện tại:** `v1.4` (Cập nhật: `2026-12-31`)
+- **Package Name:** `vn.p606.media`
+- **Ngôn ngữ & Build:** Java thuần (`app/`), build APK qua [`build-apk.sh`](./build-apk.sh)
+- **Lịch sử phiên bản chi tiết:** Xem **[`CHANGELOG.md`](./CHANGELOG.md)** và hướng dẫn AI tại [`AGENTS.md`](./AGENTS.md).
+- **Quy tắc bắt buộc khi cập nhật bản mới:** Ghi rõ thay đổi vào `CHANGELOG.md` và cập nhật block này trong `README.md` mỗi khi phát hành bản mới.
+<!-- AI-HANDOFF-SYNC:END -->
+
+
 Ứng dụng Android viết lại sạch hoàn toàn bằng Java thuần, hợp nhất **Rạp Phim (SMB / USB / Bộ nhớ máy)** và **Đầu Đĩa CD/DVD qua USB OTG** trong cùng một ứng dụng gọn nhẹ (~41 MB, hỗ trợ cả `arm64-v8a` & `armeabi-v7a`).
 
 ## Tính năng chính (v1.4)
